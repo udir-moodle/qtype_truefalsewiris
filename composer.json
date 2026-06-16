@@ -1,0 +1,17 @@
+{
+  "name": "udir-moodle/qtype_truefalsewiris",
+  "description": "Wiris Quizzes - True/False question type — Composer/Packagist mirror of the Moodle plugin qtype_truefalsewiris, auto-updated from the Moodle plugins directory.",
+  "type": "moodle-qtype",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://moodle.org/plugins/qtype_truefalsewiris",
+  "require": {
+    "composer/installers": "~1.0 || ~2.0",
+    "moodle/moodle": "4.4.* || 4.5.* || 5.0.* || 5.1.* || 5.2.*"
+  },
+  "extra": {
+    "installer-name": "truefalsewiris",
+    "moodle-composer": {
+      "component": "qtype_truefalsewiris"
+    }
+  }
+}
